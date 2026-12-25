@@ -27,6 +27,7 @@ Main findings:
   variation of the risk taken on a 2% risk budget. Simple models do at least as well as complex ones.
 
 The full analysis is in the paper, `Paper_Roberto_Berardi.pdf`.
+The 15-minute presentation is the video `recording.mp4`.
 
 ## How to run it
 
@@ -71,6 +72,7 @@ The data files are not stored in this repository (see `data/README.md`). The fir
 - `figures/`: every figure (PNG) and table (CSV) produced by the code, including those not shown in
   the paper; Appendix B of the paper says which file is behind each table and figure
 - `Paper_Roberto_Berardi.pdf`: the paper
+- `recording.mp4`: the 15-minute presentation recording
 
 ## Use of AI tools
 
